@@ -1,4 +1,7 @@
 body{
-    background-color: aqua;
+    background-image: url('https://i.pinimg.com/736x/70/70/f1/7070f160418e5b0f8e77aa60cc9b3795.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
     font-size:xx-large;
 }
